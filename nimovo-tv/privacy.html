@@ -178,19 +178,22 @@
 
         <div class="effective-date">
             <strong>Effective Date:</strong> October 22, 2026<br>
-            <strong>Last Updated:</strong> October 22, 2026
+            <strong>Last Updated:</strong> December 6, 2026
         </div>
 
         <section id="en">
         <p>This Privacy Policy describes how Nimovo Games ("we", "us", or "our") handles information when you use
             Nimovo TV ("App") on an Android TV or Google TV. Nimovo TV is a companion screen for Nimovo motion games
             (such as Magic Mirror and Cloud Aces): the game runs on your phone, and this App shows the game picture
-            that your phone sends to the TV over your own home network. The App collects no personal information.</p>
+            that your phone sends to the TV over your own home network. Since version 0.5.0 a game played in a web
+            browser at nimovo.store can use the TV too; for that the App registers the TV with nimovo.store, as
+            described below. The App collects no personal information about the people who play.</p>
 
         <h2>1. Information We Collect</h2>
         <div class="highlight-box">
-            <strong>None.</strong> The App has no account, no advertising, no purchases and no analytics. It does not
-            use a camera or a microphone, and it sends nothing to us or to any server on the internet.
+            The App has no advertising, no purchases and no analytics, and does not use a camera or a microphone.
+            The only information it sends to the internet is <strong>the TV's registration with nimovo.store</strong>
+            (section 1.4). The game picture and sound never leave your home network.
         </div>
 
         <h3>1.1 The game picture on your home network</h3>
@@ -208,8 +211,27 @@
         <p>The App reads whether the TV is on Wi-Fi or a wired network, the Wi-Fi band and the signal strength, only
             to show them on screen and help with connection problems. This information is not stored or sent.</p>
 
+        <h3>1.4 The TV's registration with nimovo.store</h3>
+        <p>So that a game in a browser can find this TV, the App registers it with nimovo.store and reports every
+            30 seconds while it is open:</p>
+        <ul>
+            <li>the TV's name (for example its model, as the TV reports it);</li>
+            <li>the TV's local IP addresses on your home network and the port the App listens on;</li>
+            <li>a random identifier for this installation and a secret created at registration.</li>
+        </ul>
+        <p>Our server also derives a one-way digest from the internet address the report comes from, only to tell
+            whether a browser and the TV share the same internet connection; the address itself is not stored. The
+            TV shows a QR code and a 6-digit code (valid for 10 minutes, usable once) that a parent uses to add the TV
+            to their Nimovo family account. A TV that is not linked to a family is deleted after 30 days unseen; a
+            linked TV is kept until the family or the TV removes it ("Remove this TV from the family" in the App's
+            menu, or "My TVs" in the library at nimovo.store). The connection to nimovo.store is encrypted (HTTPS).</p>
+        <p>When a browser streams to the TV it brings a one-time token signed by nimovo.store; the App checks it on
+            the TV and refuses anyone else on the network. The picture and sound then go straight from the browser to
+            the TV over your home network.</p>
+
         <h2>2. Data Sharing</h2>
-        <p>We do not share any information with third parties, because the App collects none.</p>
+        <p>We do not sell or share this information. The registration is stored on our own server (in Turkey) and
+            passes through Cloudflare's network, which carries traffic to nimovo.store.</p>
 
         <h2>3. Children's Privacy</h2>
         <p>Nimovo games are made for children and families. The App collects no personal information from anyone,
@@ -220,6 +242,8 @@
             <li>The picture appears only when you choose "Play on the TV" in a Nimovo game, and stops when you stop
                 it on the phone or close the App.</li>
             <li>Uninstalling the App, or clearing its storage in the TV's settings, deletes its settings.</li>
+            <li>"Remove this TV from the family" in the App's menu, or "My TVs" at nimovo.store, unlinks the TV; an
+                unlinked TV's registration is deleted after 30 days. You can also ask us to delete it.</li>
         </ul>
 
         <h2>5. Changes to This Policy</h2>
@@ -234,11 +258,13 @@
         <p>Bu politika, Nimovo Games'in Android TV ya da Google TV üzerindeki Nimovo TV uygulamasını ("Uygulama")
             kullandığınızda bilgileri nasıl ele aldığını anlatır. Nimovo TV, Nimovo hareket oyunları (Sihirli Ayna,
             Cloud Aces gibi) için bir TV ekranıdır: oyun telefonunuzda çalışır, Uygulama telefonun kendi ev ağınız
-            üzerinden gönderdiği oyun görüntüsünü TV'de gösterir. Uygulama hiçbir kişisel bilgi toplamaz.</p>
+            üzerinden gönderdiği oyun görüntüsünü TV'de gösterir. 0.5.0 sürümünden beri nimovo.store'da tarayıcıda
+            oynanan bir oyun da TV'yi kullanabilir; bunun için Uygulama TV'yi aşağıda anlatıldığı gibi nimovo.store'a
+            kaydeder. Uygulama oynayan kişiler hakkında kişisel bilgi toplamaz.</p>
 
         <h3>1. Topladığımız bilgiler</h3>
-        <p><strong>Hiçbiri.</strong> Hesap, reklam, satın alma ve analiz yoktur. Kamera ya da mikrofon kullanılmaz;
-            bize ya da internetteki herhangi bir sunucuya hiçbir şey gönderilmez.</p>
+        <p>Reklam, satın alma ve analiz yoktur; kamera ya da mikrofon kullanılmaz. İnternete giden tek bilgi
+            <strong>TV'nin nimovo.store kaydıdır</strong> (aşağıda). Oyunun görüntüsü ve sesi ev ağınızın dışına çıkmaz.</p>
 
         <h3>2. Ev ağınızdaki oyun görüntüsü</h3>
         <p>Oynarken telefonunuzdaki Nimovo oyunu görüntüsünü (ayna görüntünüz dahil olabilir) bu Uygulamaya
@@ -255,6 +281,20 @@
         <p>Uygulama, bağlantı sorunlarına yardımcı olmak için TV'nin Wi-Fi'da mı kablolu ağda mı olduğunu, Wi-Fi
             bandını ve sinyal gücünü yalnızca ekranda göstermek için okur; bu bilgi saklanmaz, gönderilmez.</p>
 
+        <h3>4a. TV'nin nimovo.store kaydı</h3>
+        <p>Tarayıcıdaki bir oyunun bu TV'yi bulabilmesi için Uygulama TV'yi nimovo.store'a kaydeder ve açıkken 30
+            saniyede bir şunları bildirir: TV'nin adı (ör. TV'nin bildirdiği model), ev ağındaki yerel IP adresleri ve
+            dinlediği port, bu kuruluma ait rastgele bir kimlik ve kayıtta oluşturulan bir gizli anahtar. Sunucumuz
+            bildirimin geldiği internet adresinden, yalnızca bir tarayıcıyla TV'nin aynı internet bağlantısında olup
+            olmadığını anlamak için tek yönlü bir özet çıkarır; adresin kendisi saklanmaz. TV, bir ebeveynin TV'yi
+            Nimovo aile hesabına eklemesi için bir QR ve 6 haneli bir kod gösterir (10 dakika geçerli, tek kullanımlık).
+            Aileye bağlı olmayan bir TV 30 gün görünmezse kaydı silinir; bağlı TV, aile ya da TV kaldırana kadar tutulur
+            (Uygulama menüsünde "Bu TV'yi aileden kaldır" ya da nimovo.store kütüphanesinde "TV'lerim"). nimovo.store
+            bağlantısı şifrelidir (HTTPS). Bir tarayıcı görüntü gönderirken nimovo.store'un imzaladığı tek seferlik bir
+            anahtar getirir; Uygulama bunu TV'de kontrol eder ve ağdaki başka hiç kimseyi kabul etmez. Bu bilgileri
+            satmayız ve paylaşmayız; kayıt kendi sunucumuzda (Türkiye) tutulur ve nimovo.store trafiğini taşıyan
+            Cloudflare ağından geçer.</p>
+
         <h3>5. Çocukların gizliliği</h3>
         <p>Nimovo oyunları çocuklar ve aileler için yapılmıştır. Uygulama COPPA, GDPR ve KVKK doğrultusunda 13 yaşından
             küçük çocuklar dahil hiç kimseden kişisel bilgi toplamaz.</p>
@@ -264,12 +304,14 @@
             <li>Görüntü yalnızca bir Nimovo oyununda "TV'de oyna"yı seçtiğinizde gelir; telefondan durdurduğunuzda ya
                 da Uygulamayı kapattığınızda durur.</li>
             <li>Uygulamayı kaldırmak ya da TV ayarlarından depolamasını temizlemek ayarlarını siler.</li>
+            <li>Uygulama menüsündeki "Bu TV'yi aileden kaldır" ya da nimovo.store'daki "TV'lerim" TV'yi aileden ayırır;
+                ayrılmış TV'nin kaydı 30 gün sonra silinir. Silinmesini bizden de isteyebilirsiniz.</li>
         </ul>
 
         <h3>7. Değişiklikler ve iletişim</h3>
         <p>Bu politikayı güncelleyebiliriz; yeni sürüm bu sayfada yayımlanır. Sorularınız için:
             <a href="mailto:hudaiapa88@gmail.com">hudaiapa88@gmail.com</a></p>
-        <p><em>Yürürlük tarihi: 22 Ekim 2026</em></p>
+        <p><em>Yürürlük tarihi: 22 Ekim 2026 · Son güncelleme: 6 Aralık 2026</em></p>
         </section>
     </div>
 
