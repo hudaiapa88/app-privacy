@@ -166,7 +166,7 @@
         <!-- ============================ ENGLISH ============================ -->
         <section id="en" class="lang-section" lang="en">
             <div class="effective-date">
-                <strong>Last Updated:</strong> November 17, 2026<br>
+                <strong>Last Updated:</strong> December 22, 2026<br>
                 <strong>Also available in:</strong> <a href="#tr">Türkçe</a>
             </div>
 
@@ -293,11 +293,12 @@
 
             <h2>4. Accessibility Service Disclosure</h2>
             <div class="warning-box">
-                <p>Vuo uses Android's Accessibility Service API <strong>only</strong> to perform the remote user's taps and gestures on your phone while the phone is being controlled from your PC.</p>
+                <p>Vuo uses Android's Accessibility Service API <strong>only</strong> so that a device you approved can control this one: it performs taps and gestures, presses Back, Home and Recents, and types into the selected text field.</p>
                 <ul>
                     <li>The service is off by default. You enable it yourself in Android settings, after Vuo shows a prominent disclosure explaining this use and asks for your consent.</li>
-                    <li>It does <strong>not</strong> read, collect, store or share screen content, text you type, passwords or any personal data.</li>
-                    <li>No data obtained through the Accessibility API leaves your device.</li>
+                    <li>While you type from the other device, it reads the text and cursor position of the selected text field, only to insert or delete characters there. This is processed on the device, kept only in memory and never sent anywhere.</li>
+                    <li>On Android TV, it also reads the positions of selectable items on the screen (not their text) and sends them over the encrypted session to your connected phone, so the phone can work as a remote.</li>
+                    <li>We do <strong>not</strong> collect, store or share any data obtained through the Accessibility API, and it is not used for ads.</li>
                     <li>You can turn it off at any time in Android Settings → Accessibility.</li>
                 </ul>
             </div>
@@ -365,7 +366,7 @@
         <!-- ============================ TÜRKÇE ============================ -->
         <section id="tr" class="lang-section" lang="tr">
             <div class="effective-date">
-                <strong>Son güncelleme:</strong> 17 Kasım 2026<br>
+                <strong>Son güncelleme:</strong> 22 Aralık 2026<br>
                 <strong>Diğer dil:</strong> <a href="#en">English</a>
             </div>
 
@@ -492,11 +493,12 @@
 
             <h2>4. Erişilebilirlik Hizmeti Açıklaması</h2>
             <div class="warning-box">
-                <p>Vuo, Android Erişilebilirlik Hizmeti API'sini <strong>yalnızca</strong> telefonunuz bilgisayardan kontrol edilirken, uzaktaki kullanıcının dokunma ve hareketlerini telefonunuzda uygulamak için kullanır.</p>
+                <p>Vuo, Android Erişilebilirlik Hizmeti API'sini <strong>yalnızca</strong> onayladığınız bir cihazın bu cihazı kontrol edebilmesi için kullanır: dokunma ve hareketleri uygular, Geri, Ana ekran ve Son uygulamalar tuşlarına basar ve seçili yazı alanına yazar.</p>
                 <ul>
                     <li>Hizmet varsayılan olarak kapalıdır. Vuo bu kullanımı açıkça anlatan bir bilgilendirme gösterip onayınızı aldıktan sonra, hizmeti Android ayarlarından siz açarsınız.</li>
-                    <li>Ekran içeriğini, yazdığınız metinleri, şifreleri veya herhangi bir kişisel veriyi <strong>okumaz, toplamaz, saklamaz ve paylaşmaz</strong>.</li>
-                    <li>Erişilebilirlik API'si üzerinden elde edilen hiçbir veri cihazınızdan çıkmaz.</li>
+                    <li>Diğer cihazdan yazarken, yalnızca karakter eklemek veya silmek için seçili yazı alanının metnini ve imleç konumunu okur. Bu bilgi cihazda işlenir, yalnızca bellekte tutulur ve hiçbir yere gönderilmez.</li>
+                    <li>Android TV'de ayrıca ekrandaki seçilebilir öğelerin konumlarını (metinlerini değil) okur ve telefonun kumanda olarak çalışması için şifreli oturum üzerinden bağlı telefonunuza gönderir.</li>
+                    <li>Erişilebilirlik API'si üzerinden elde edilen hiçbir veriyi <strong>toplamayız, saklamayız ve paylaşmayız</strong>; bu veriler reklam için kullanılmaz.</li>
                     <li>Hizmeti istediğiniz zaman Android Ayarlar → Erişilebilirlik bölümünden kapatabilirsiniz.</li>
                 </ul>
             </div>
